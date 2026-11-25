@@ -20,6 +20,7 @@ conda create -n tracpaths python=3.8.20 pip
 conda activate tracpaths
 pip install -r requirements.txt
 ```
+NB: TRAC-PATHS is not compatible with python 13 or above.
 
 <br>
 
@@ -52,7 +53,7 @@ For example, from this directory:
 python3 TRACPATHS/TRAC.py -f Example/test.mp4 -t Example/TagList.csv -w True -o Results/test -r True -m 500 -M 2500 -i 5
 ```
 
-The result should be three files in the *Results* directory, test_raw.csv, test_noID.csv, and test_raw.mp4. test_raw.csv contains data on identified tags, while test_noID.csv contains data on potential tags. test_raw.mp4 is a video with marked identified tags (in green, with the ID) and potential tags (in yellow).
+The result should be three files in the *Results* directory, test_raw.csv, test_noID.csv, and test_raw.mp4. test_raw.csv contains data on identified tags, while test_noID.csv contains data on potential tags. test_raw.mp4 is a video with marked identified tags (in green, with the ID) and potential tags (in yellow). Examples of these can be found in Results/Examples.
 
 To predict tracks from existing data on identified and potential tag locations, run PATHS.
 
